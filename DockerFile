@@ -1,0 +1,7 @@
+# Dockerfile
+FROM n8nio/n8n:latest
+
+# Optional: add additional npm modules or OS dependencies
+# RUN npm install some-module -g
+
+# n8n image already defines entrypoint
